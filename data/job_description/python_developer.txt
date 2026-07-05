@@ -1,0 +1,15 @@
+Python Developer
+
+Required Skills:
+Python
+SQL
+Git
+FastAPI
+Machine Learning
+AWS
+
+Responsibilities:
+Develop REST APIs using FastAPI.
+Work with SQL databases.
+Build machine learning solutions.
+Collaborate using Git and GitHub.
